@@ -1,0 +1,14 @@
+{
+  "model": "https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium",
+  "egitimVerisi": "ClArTTS (2023) — Ajinkya Kulkarni, Atharva Kulkarni, Sara Abedalmon'em Mohammad Shatnawi, Hanan Aldarmaki",
+  "kaynak": "https://www.isca-archive.org/interspeech_2023/kulkarni23_interspeech.html",
+  "veriLisansi": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "ses": "Habibi Arapça • Piper ar_JO-clartts-medium • Ogg Opus. Özgün ders içerikleri yapay sesle okunmuş, konuşma hızı, duraklar ve ses düzeyi düzenlenmiştir. Diyaloglardaki kadın replikleri için telefonun ses hizmeti kullanılır.",
+  "dizin": {
+    "sha256": "1eac09291247a2660f7af743e50820646a39e4317a90d32d19802818dd20bfa9",
+    "bytes": 153020,
+    "sayfa": 256,
+    "surum": 2
+  },
+  "sesDosyasi": 34597
+}
